@@ -25,7 +25,7 @@ function setTr(on){document.body.classList.toggle("tr",on);try{localStorage.setI
 function nav(extra,active){
   return '<div class="nav"><a href="#/"><img src="'+A+'img/logo.png" alt="logo"></a><a href="#/" class="b">Conversation Lab'+(active==="games"?' · Games':'')+'</a><div class="l">'+(extra||"")+
   '<a class="hm '+(active==="lessons"?"on":"")+'" href="#/lessons">Lessons</a><a class="hm '+(active==="games"?"on":"")+'" href="#/games">Practice</a><a class="hm" href="#/lesson/10/sim">Role-plays</a><button class="trb" data-act="tr">'+ic("languages",18)+'<span dir="rtl">ترجمة</span> / Translate</button></div></div>'}
-function foot(){return '<div class="foot slimfoot"><img src="'+A+'img/logo.png" alt=""><span>منهج المسارات</span><span>إعداد أ. بروج م. شعيب</span></div>'}
+function foot(){return '<div class="foot slimfoot"><img src="'+A+'img/logo.png" alt=""><span>نظام المسارات</span><span>إعداد أ. بروج م. شعيب</span></div>'}
 function home(){
   var l10=L(10),sim=l10.sim;
   var go='<span class="go">Play '+ic("arrow-right",14)+'</span>';

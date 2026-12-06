@@ -11,7 +11,7 @@ function norm(s){return String(s).toLowerCase().replace(/[’‘]/g,"'").replace
 function scn(n){return n.indexOf("mosque")===0?CR+n:SC+n}
 var L=function(n){return U[n-1]};
 var STICK=["bench","book","camel","camera","compass","dallah","dhow","dye","easel","falcon","fort","headphones","lantern","loom","magnifier","medal","mic","mosque","museum","palm","pearl","pen","robot","sadu","satellite","stamp","tablet","tower","towers","traffic","trophy","vase"];
-var CREDIT='Prepared by: Buruj M. Shuaib &nbsp;·&nbsp; <bdi dir="rtl">إعداد: أ. بروج م. شعيب — مديرة المدرسة: أ. شريفة الصقر</bdi>';
+var CREDIT='Prepared by: Buruj M. Shuaib &nbsp;·&nbsp; <bdi dir="rtl">إعداد: أ. بروج م. شعيب · مديرة المدرسة: أ. شريفة الصقر</bdi>';
 var player=new Audio(), playingBtn=null;
 function playAu(id,btn){
   if(playingBtn&&playingBtn===btn&&!player.paused){player.pause();btn.classList.remove("on");btn.innerHTML=ic("volume-2",16);return}
@@ -25,7 +25,7 @@ function setTr(on){document.body.classList.toggle("tr",on);try{localStorage.setI
 function nav(extra,active){
   return '<div class="nav"><a href="#/"><img src="'+A+'img/logo.png" alt="logo"></a><a href="#/" class="b">Conversation Lab'+(active==="games"?' · Games':'')+'</a><div class="l">'+(extra||"")+
   '<a class="hm '+(active==="lessons"?"on":"")+'" href="#/lessons">Lessons</a><a class="hm '+(active==="games"?"on":"")+'" href="#/games">Practice</a><a class="hm" href="#/lesson/10/sim">Role-plays</a><button class="trb" data-act="tr">'+ic("languages",18)+'<span dir="rtl">ترجمة</span> / Translate</button></div></div>'}
-function foot(){return '<div class="foot slimfoot"><img src="'+A+'img/logo.png" alt=""><span>نظام المسارات</span><span>إعداد أ. بروج م. شعيب</span><span>مديرة المدرسة: أ. شريفة الصقر</span><span class="credit-supervision" hidden></span></div>'}
+function foot(){return '<div class="foot slimfoot"><img src="'+A+'img/logo.png" alt=""><span>نظام المسارات</span><span>إعداد أ. بروج م. شعيب · مديرة المدرسة: أ. شريفة الصقر</span><span class="credit-supervision" hidden></span></div>'}
 function home(){
   var l10=L(10),sim=l10.sim;
   var go='<span class="go">Play '+ic("arrow-right",14)+'</span>';
@@ -267,7 +267,7 @@ function printCopy(l){
     else if(e.type==="type")b='<div class="two">'+e.items.map(function(it,i){return '<div class="it">'+(i+1)+'. '+(it[0].indexOf("___")>=0?it[0].replace("___",dl("22mm")):it[0]+' '+dl("26mm"))+'</div>'}).join("")+'</div>';
     else if(e.type==="write"){b=(e.items||[]).map(function(x){return '<div class="it">'+x+'</div>'}).join("");for(var k=0;k<Math.max(e.lines,5);k++)b+='<div class="wl"></div>'}
     return '<div class="ps">'+(e.sec?'<div class="sl">'+e.sec+'</div>':'')+'<h4>'+e.h+'</h4>'+b+'</div>'}).join("");
-  return '<div class="pcopy">'+wsHead(l,false)+secs+'<div class="pf">Prepared by: Buruj M. Shuaib — مديرة المدرسة: أ. شريفة الصقر</div></div>';
+  return '<div class="pcopy">'+wsHead(l,false)+secs+'<div class="pf">Prepared by: Buruj M. Shuaib · مديرة المدرسة: أ. شريفة الصقر</div></div>';
 }
 function fillPrint(l){$("#printArea").innerHTML=printCopy(l)+'<div class="cut">'+ic("scissors",16)+'</div>'+printCopy(l)}
 function doPrint(l){fillPrint(l);setTimeout(function(){window.print()},150)}
